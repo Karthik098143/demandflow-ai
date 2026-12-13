@@ -1,0 +1,29 @@
+# Environment variables & secrets (NEVER commit real .env files)
+.env
+.env.*
+!.env.example
+
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Local SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Node.js & Vite build artifacts
+node_modules/
+dist/
+*.tsbuildinfo
+*.local
+
+# Archives, logs, and OS files
+*.zip
+*.log
+.DS_Store
+Thumbs.db
